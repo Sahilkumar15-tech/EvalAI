@@ -88,7 +88,8 @@ class TextPreprocessor:
     @classmethod
     def remove_stopwords_safe(cls, text: str, preserve_negations: bool = True) -> str:
         """
-        Removes filler stopwords while strictly keeping negation words
+        Removes filler stopwords while strictly keeping negation words 
+        to reduce the vocabulary size we are removing the common repeataed words
         ('not', 'never', 'cannot', 'without') to preserve polarity.
         """
         tokens = cls.tokenize(text)
