@@ -4,7 +4,7 @@ EvalAI is a Python and Streamlit project that helps instructors review student a
 
 The goal is to make answer review more consistent and easier to inspect—not to replace an instructor. Faculty can correct OCR text, review the rubric breakdown, and adjust or approve the final marks.
 
-## What the project does
+## What the project does inside it
 
 For each submitted answer-sheet image, EvalAI:
 
