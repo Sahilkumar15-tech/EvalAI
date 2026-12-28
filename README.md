@@ -106,6 +106,7 @@ The application reads its default questions, rubric, and sample images from `dat
 
 Open a terminal in the project directory.
 
+
 ### Windows PowerShell
 
 ```powershell
